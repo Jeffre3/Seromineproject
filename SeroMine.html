@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seromine</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="SeroMine.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Jersey+20&display=swap');
+    </style>
+</head>
+<body>
+    <div class="navbar navbar-expand-lg">
+        <div class="container-fluid d-flex justify-content-between align-items-center"> <!-- Flexbox container -->
+            <div class="logo">
+                <img src="logo.svg" alt="Logo">
+            </div>
+            <div>
+                SeroMine
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="SeroMine.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="focusfun.html">FocusFun</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Task Manager
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="todolist.html">To-Do-List</a></li>
+                            <li><a class="dropdown-item" href="journalnote.html">Journal</a></li>
+                            <li><a class="dropdown-item" href="trivia.html">Trivia</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About Us
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#about-section">About SeroMine</a></li>
+                            <li><a class="dropdown-item" href="#about-developers">About Developers</a></li>
+                            <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Account Settings
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.php">Log Out</a></li>
+                            <li><a id="large-text" class="dropdown-item">Increase Text</a></li>
+                            <li><a id="smaller-text"class="dropdown-item">Decrease Text</a></li>
+                            <li><a id="original-text"class="dropdown-item">Restore Text Size</a></li>
+                </ul>
+                    </li>
+            </div>
+        </div>
+    </div>
+
+    <header class="page-header header container-fluid" style="background-image: url('finalbg.png'); background-size: cover;">
+        <div class="overlay"></div>
+        <div class="description" style="font-family: 'Jersey 20', sans-serif;">
+            <h1>Welcome to SeroMine</h1>
+            <p>"Sharpening minds, brightening lives: SeroMine where ADHD meets fun and focus."</p>
+        </div>
+    </header>
+
+    <div class="style" style="background-image: url('header3bg.png');background-size: cover;">
+        <div class="offer-text">
+            <h2><center>What We Offer</center></h2>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-4 text-center"> <!-- Added 'text-center' class -->
+                    <div class="card">
+                        <p class="offer-title">Brain Teasers</p>
+                        <img src="gaming.gif" class="card-img-top" alt="Offer 1">
+                        <div class="card-body">
+                            <p class="card-text">Explore, Play, Learn! Dive into a world of fun with exciting games designed to entertain and educate. Sharpen your skills, expand your mind, and have a blast along the way.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 text-center"> <!-- Added 'text-center' class -->
+                    <div class="card">
+                        <p class="offer-title">Task and Journal Monitorting</p>
+                        <img src="diary.gif" class="card-img-top" alt="Offer 2">
+                        <div class="card-body">
+                            <p class="card-text">Organize, journal, and achieve with SeroMine's digital tools! Stay focused, set goals, and track progress effortlessly. Start your journey to clarity and accomplishment today!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 text-center"> <!-- Added 'text-center' class -->
+                    <div class="card">
+                        <p class="offer-title">Fun Trivia</p>
+                        <img src="did-you-know.gif" class="card-img-top" alt="Offer 3">
+                        <div class="card-body">
+                            <p class="card-text">Expand your knowledge, one question at a time! Engage your curiosity with SeroMine's daily trivia challenges. Learn something new every day and become a trivia master!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid" style="background-image: url('offerbg.png');background-size: cover; margin-top: 50px; margin-bottom: 50px;">
+        <div class="accordion-card">
+            <div class="card-body">
+              <h2><center>About SeroMine</center></h2>
+                <div id="about-section" class="accordion" style="background-color: #ffffff00;">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Our Mission
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                At SeroMine, we are dedicated to providing a fun, safe, and educational environment for children with ADHD. Our mission is to help them stay focused, sharpen their minds, and enjoy learning.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                Our Vision
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Our vision is to create a world where children with ADHD are empowered to reach their full potential. We believe that with the right support and tools, every child can succeed.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Our Values
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <p>1. Improve focus and productivity by developing interactive brainteasers, journaling prompts, and trivia games that stimulate cognitive function, improve concentration, and increase productivity.</p> 
+                                <p>2. Promote Personal Growth: Provide a platform for self-reflection and goal-setting through our daily journal feature, empowering users to track their progress, celebrate achievements, and cultivate positive habits.</p>
+                                <p>3. Continuous Improvement: We solicit feedback from our users in order to constantly improve and develop our platform, including user suggestions, addressing issues, and iterating on features to better meet the changing needs of people with ADHD. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="margin-top: 50px; margin-bottom: 50px;">
+        <h2><center>ABOUT DEVELOPERS</center></h2>
+        <div id="about-developers" class="container-fluid">
+            <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,700italic' rel='stylesheet' type='text/css'>
+            <ul class="timeline">
+                <li>
+                    <div class="direction-r">
+                        <div class="flag-wrapper">
+                            <img src="eunice.png" class="card-img bottom" alt="">
+                            <span class="flag">Eunice Ibardaloza</span>
+                            <span class="time-wrapper"><span class="time">Frontend Developer and UX Designer</span></span>
+                        </div>
+                        <div class="desc"> I began my work as a designer, utilizing Moqups and Figma to create wireframes. We have created an application for the most popular hotel and resort sites in the Philippines, specifically on Luzon Island. I have a background in frontend web development and continue to advance in this industry. I have a modest history in backend programming, however my primary strength is frontend.
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="direction-l">
+                        <div class="flag-wrapper">
+                            <img src="kent.png" class="card-img-bottom" alt="">
+                            <span class="flag">Kent Benedick Iguiz</span>
+                            <span class="time-wrapper"><span class="time">Frontend Developer and Backend Developer</span></span>
+                        </div>
+                        <div class="desc">I made educational websites, interactive websites, and a web application concerning the environment throughout my time in college. As a second-year BSIT, we already completed a number of functional and interactive websites utilizing html, css, javascript, bootstrap, jquery, and php.</div>
+                    </div>
+                </li>
+                <li>
+                    <div class="direction-r">
+                        <div class="flag-wrapper">
+                            <img src="jeffrey.png" class="card-img-bottom" alt="">
+                            <span class="flag">Jeffrey Lagunero</span>
+                            <span class="time-wrapper"><span class="time">Frontend Developer and Backend Developer</span></span>
+                        </div>
+                        <div class="desc">So this is about my programming experience. I know HTML, CSS, and JavaScript. I and my groupmates created a clothing business website with a CRUD database, and I learnt about databases from my brother, an IT graduate, in order to learn more about the IT sector and work in IT for almost a year. I want to start my own modest website and introduce myself to the IT sector.
+                        </div>
+                    </div>
+                </li>
+              
+            </ul>
+        </div>      
+        <div class="text-center p-3">
+            © 2024 SeroMine, All rights reserved.
+        </div>
+    </footer>
+    <script src="SeroMne.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

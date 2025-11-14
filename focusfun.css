@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:500');
+body {
+    background-image: url('focusfunbgk.png');
+    background-size: cover;
+    background-repeat: no-repeat; /* Prevent the background image from repeating */
+    background-attachment: fixed; /* Fix the background image in place */
+}
+
+.navbar {
+    background-color: #FAEDF0;
+    color: rgb(5, 0, 0);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.nav-link {
+    padding-right: 20px;
+}
+
+.navbar a {
+    color: #070000;
+    text-decoration: none;
+    padding: 14px 20px;
+    text-align: center;
+    margin-right: 10px;
+    font-family: 'Montserrat', sans-serif;
+    &:hover {
+        color: #FF90BC;
+    }
+}
+
+.navbar .navbar-collapse {
+    justify-content: flex-end; /* Align items to the right */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.logo img {
+    width: 60px;
+    height: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.col {
+    flex: 1 0 25%;
+    padding: 20px;
+}
+
+.dropdown-menu {
+    background-color: #B784B7;
+    color: rgb(0, 0, 0);
+    border: none;
+}
+
+.dropdown-item {
+    padding: 5px 15px;
+    font-size: 14px;
+}
+
+.dropdown-item:hover {
+    background-color: #F3D0D7;
+}
+
+.container {
+    margin-top: 250px;
+}
+
+.card {
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+.card-text {
+    color: #6c757d;
+    text-align: justify;
+}
+
+.btn-primary {
+    background-color: blue;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: rgb(104, 104, 227);
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia App</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="trivia.css">
+</head>
+<body>
+    <div class="container d-flex flex-column justify-content-center align-items-center h-100">
+        <div class="trivia-box mb-4">
+            <div class="box">
+                <h1 class="title">TRIVIA</h1>
+                <h3 class="subtitle">Did you know?</h3>
+                <textarea class="form-control mb-4" id="fact" rows="3" placeholder="Fact about anything">Prevalence: ADHD is one of the most common neurodevelopmental disorders of childhood, affecting approximately 5% of children globally.
+                </textarea>
+                <div class="page-indicator mb-4">
+                    Page <span id="currentPage"></span> of <span id="totalPages"></span>
+                </div>
+                <button id="prevBtn" class="btn btn-primary mr-2">Back</button>
+                <button id="nextBtn" class="btn btn-primary mr-2">Next</button>
+                
+                
+                <div class="text-center mt-3">
+                    <a href="focusfun.html" class="btn btn-secondary btn-block">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="trivia.js"></script>
+</body>
+</html>

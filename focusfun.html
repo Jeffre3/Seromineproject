@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Selection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="focusfun.css">
+</head>
+<body>
+  <div class="navbar navbar-expand-lg">
+    <div class="container-fluid d-flex justify-content-between align-items-center"> <!-- Flexbox container -->
+        <div class="logo">
+            <img src="logo.svg" alt="Logo">
+        </div>
+        <div>
+          SeroMine
+      </div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="SeroMine.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="focusfun.html">FocusFun</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Task Manager
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="todolist.html">To-Do-List</a></li>
+                        <li><a class="dropdown-item" href="journalnote.html">Journal</a></li>
+                        <li><a class="dropdown-item" href="trivia.html">Trivia</a></li>
+                    </ul>
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          About Us
+                      </a>
+                      <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#about-section">About SeroMine</a></li>
+                          <li><a class="dropdown-item" href="#about-developers">About Developers</a></li>
+                          <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+                      </ul>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Account Settings
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="index.php">Log Out</a></li>
+                        <li><a id="large-text" class="dropdown-item">Increase Text</a></li>
+                        <li><a id="smaller-text"class="dropdown-item">Decrease Text</a></li>
+                        <li><a id="original-text"class="dropdown-item">Restore Text Size</a></li>
+                    </ul>
+                </li>
+          </div>
+      </div>
+  </div>
+    <div class="container text-center">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4">
+          <div class="col">
+            <div class="card">
+                <img src="nameobject.gif" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">NAME THE OBJECT</h5>
+                  <p class="card-text">This classic game involves flipping over cards then matches the image to the given name</p>
+                  <a href="matching.html" class="btn btn-primary">START GAME</a>
+                </div>
+              </div>
+          </div>
+          <div class="col">
+            <div class="card">
+                <img src="Spellbound.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">SPELLBOUND</h5>
+                  <p class="card-text">Spell it right, dive into fun. challenge your mind. and expand your vocabulary.</p>
+                  <a href="gawanijeff.html" class="btn btn-primary">START GAME</a>
+                </div>
+              </div>
+          </div>
+          <div class="col">
+            <div class="card">
+            <img src="mathgamebg.gif" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">MATH-TINIK</h5>
+              <p class="card-text">This is a mathematical game where kids will be able to learn all the mathematical operators</p>
+              <a href="math.html" class="btn btn-primary">START GAME</a>
+            </div>
+          </div>
+        </div>
+          <div class="col">
+            <div class="card">
+                <img src="Word Puzzle.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">WORD PUZZLE</h5>
+                  <p class="card-text">Challenge your word skills with fill in the blank! Complete sentences with missing words</p>
+                  <a href="game.html" class="btn btn-primary">START GAME</a>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+      <script src="SeroMne.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
